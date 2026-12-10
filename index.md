@@ -10,6 +10,7 @@ title: 22ps
 
 - [あしたの声](ashita-no-koe/) — 夜に声を残し、朝、知らない誰かの声を代わりに聴く iPhone アプリ（[利用規約](ashita-no-koe/terms.html)・[プライバシーポリシー](ashita-no-koe/privacy-policy.html)）
 - [カフェインと書いて覚悟と読む](kakugo/) — 飲んだら1タップ。3時間後に「この3時間何をしてた？」と問い詰められる iPhone アプリ（[利用規約](kakugo/terms.html)・[プライバシーポリシー](kakugo/privacy-policy.html)）
+- [縛りカラオケ](shibari-karaoke/) — カラオケで「次なに歌う？」に迷ったら、タップ1回で「縛り」のお題が出る iPhone アプリ（[プライバシーポリシー](shibari-karaoke/privacy-policy.html)）
 
 ## お問い合わせ
 
