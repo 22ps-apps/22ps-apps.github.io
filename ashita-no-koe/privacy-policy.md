@@ -64,6 +64,7 @@ title: あしたの声 プライバシーポリシー
 | 送り先 | 送る情報 | 目的 |
 |---|---|---|
 | Google LLC（Firebase Authentication） | 利用者ID、端末の種類・OSのバージョン・アプリの識別子 | 匿名ログインのため |
+| Google LLC（Firebase App Check） | アプリと端末が本物であることを示す印（Apple の App Attest・DeviceCheck が発行するもの）、アプリの識別子 | 不正なアクセスを防ぐため |
 | Google LLC（Cloud Firestore） | 声、呼び名、性別、いいね、通報、利用状況の合計の数、端末の種類・OSのバージョン・アプリの識別子 | 便りの保存と配信、利用状況の集計のため |
 
 データの保存場所は、日本（東京リージョン）です。Google LLC は米国の事業者です。Firebase のプライバシーとセキュリティについては https://firebase.google.com/support/privacy をご覧ください。
