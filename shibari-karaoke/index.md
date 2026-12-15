@@ -6,6 +6,7 @@ title: 縛りカラオケ サポート
 
 カラオケで「次なに歌う？」に迷ったら、タップ1回で「縛り」のお題が出る iPhone アプリです。
 
+- [App Store で見る](https://apps.apple.com/jp/app/id6845567144?pt=129967203&ct=web-page-support-202712&mt=8)
 - [プライバシーポリシー](privacy-policy.html)
 
 ## よくある質問
